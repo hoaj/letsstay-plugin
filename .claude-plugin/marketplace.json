@@ -1,0 +1,16 @@
+{
+  "name": "letsstay",
+  "owner": {
+    "name": "hoaj"
+  },
+  "metadata": {
+    "description": "List Lets Stay's available rental homes in Denmark."
+  },
+  "plugins": [
+    {
+      "name": "letsstay",
+      "source": "./",
+      "description": "List Lets Stay's available rental homes in Denmark."
+    }
+  ]
+}

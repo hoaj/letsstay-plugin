@@ -1,0 +1,18 @@
+{
+  "name": "letsstay",
+  "description": "List Lets Stay's available rental homes in Denmark.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hoaj"
+  },
+  "homepage": "https://github.com/hoaj/letsstay-plugin",
+  "repository": "https://github.com/hoaj/letsstay-plugin",
+  "keywords": [
+    "letsstay"
+  ],
+  "skills": [
+    "./skills/letsstay",
+    "./skills/letsstay-deploy",
+    "./skills/letsstay-feedback"
+  ]
+}
