@@ -7,7 +7,7 @@ export default defineSite({
   plugin: "letsstay",
   skill: "letsstay",
   repo: "hoaj/letsstay-plugin",
-  version: "0.1.0",
+  version: "0.1.1",
   generatedWith: "0.35.1",
   origin: "https://letsstay.dk",
   auth: "none" as Auth,

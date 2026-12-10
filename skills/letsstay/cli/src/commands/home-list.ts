@@ -90,7 +90,8 @@ export default defineCommand({
             petsAllowed: u.facilities.includes("domestic_animal"),
             latitude: located ? lat! : null,
             longitude: located ? lng! : null,
-            imageUrl: u.image_url || null,
+            // A home without a photo gets the site's grey "no picture" placeholder (no-picture.jpg).
+            imageUrl: (u.image_url && !u.image_url.includes("/no-picture.") && u.image_url) || null,
           };
         }),
     };
